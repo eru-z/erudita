@@ -64,6 +64,8 @@ sup a, .references-list a { color: #13599b; }
 .achievement-type { display: block; margin-bottom: 4px; font: 10px Arial, Helvetica, sans-serif; letter-spacing: .08em; color: #666; }
 .achievement-award h3 { font-size: 21px; }
 .achievement-entry p { margin: 3px 0 0; }
+.achievement-reference-link { margin-top: 16px !important; font: 12px Arial, Helvetica, sans-serif; }
+.achievement-reference-link a { color: #13599b; }
 .education-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 35px; }
 .education-list article { padding-top: 15px; }
 .education-list p { margin-top: 6px; }
@@ -76,7 +78,7 @@ sup a, .references-list a { color: #13599b; }
 .credential-action { min-width: 0; text-align: right; }
 .credential-link { color: #13599b; font: 11px Arial, Helvetica, sans-serif; white-space: nowrap; }
 .references-list { margin: 2px 0 15px; padding-left: 25px; font-size: 12px; line-height: 1.45; }
-.references-list li { padding-left: 4px; }
+.references-list li { padding: 4px 0 4px 4px; }
 .site-footer { border-top: 1px solid #d9d9d9; padding: 15px 0 21px; display: flex; justify-content: space-between; align-items: center; font-size: 10px; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 20px; align-items: center; }
 .footer-links a { display: inline-flex; align-items: center; gap: 4px; }
